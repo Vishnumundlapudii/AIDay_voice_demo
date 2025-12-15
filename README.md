@@ -32,8 +32,8 @@ A real-time voice assistant application featuring speech-to-text, AI response ge
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repository-url>
-cd VoiceAI_demo
+git clone https://github.com/Vishnumundlapudii/AIDay_voice_demo.git
+cd AIDay_voice_demo
 ```
 
 ### 2. Create Python Virtual Environment
@@ -101,13 +101,6 @@ This is the main demo application with real-time features:
 python working_voice_demo.py
 ```
 
-### Option 2: REST API Server
-
-Alternative implementation using REST endpoints:
-
-```bash
-python server_enhanced.py
-```
 
 ### Access the Application
 
@@ -144,25 +137,7 @@ Key parameters in `config_clean.py`:
 | `LLM_MAX_TOKENS` | Maximum response length | 150 |
 | `LLM_TEMPERATURE` | AI creativity level | 0.7 |
 
-## Utility Scripts
-
-### Warm-up Models
-
-Pre-load models for faster initial response:
-
-```bash
-python warmup_models.py
-```
-
-### Demo Preparation
-
-Set up demo environment with optimal settings:
-
-```bash
-python prepare_demo.py
-```
-
-### Configuration Verification
+## Configuration Verification
 
 Check your configuration settings:
 
@@ -243,15 +218,13 @@ WS /ws
 ### Project Structure
 
 ```
-VoiceAI_demo/
+AIDay_voice_demo/
 ├── working_voice_demo.py    # Main WebSocket application
-├── server_enhanced.py       # REST API alternative
 ├── config_clean.py          # Unified configuration
 ├── requirements.txt         # Python dependencies
 ├── .env.example            # Environment template
-├── web/
-│   └── index.html          # Web interface
-└── utility scripts...
+└── web/
+    └── index.html          # Web interface
 ```
 
 ### Adding Features
