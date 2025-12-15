@@ -1,9 +1,7 @@
-# Pipecat Voice Assistant Requirements
+# Voice AI Demo Requirements
 # Requires Python 3.10+ (tested with Python 3.12.3)
 
-pipecat-ai[silero,audio]==0.0.36
-
-# Additional packages that pipecat doesn't include
+# Core packages
 fastapi==0.111.0
 uvicorn[standard]==0.30.1
 websockets==12.0
@@ -14,9 +12,6 @@ numpy==1.26.4
 python-dotenv==1.0.1
 openai
 
-# Note: The following are installed automatically by pipecat:
-# - openai (>=1.74.0)
-# - aiohttp (>=3.11.12)
-# - aiofiles (>=24.1.0)
-# - loguru (>=0.7.3)
-# - torch and torchaudio
+# Audio and ML packages
+aiohttp==3.11.12
+loguru==0.7.3
